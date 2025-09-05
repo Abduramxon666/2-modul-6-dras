@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.div{
+    background: #CD5D5D;
+    width: 1440px;
+height: 1024px;
+text-align: center;
+}
+.elementi{
+    color: darkorange;
+    justify-content: center;
+    font-family: Inter;
+}
+.diva{
+    width: 100;
+height: 37;
+padding: 166px 113px;
+font-family: Inter;
+font-weight: 400;
+font-style: Regular;
+font-size: 40px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+}
+.h{
+   width: 100;
+height: 140;
+top: 173px;
+left: 166px;
+angle: 0 deg;
+opacity: 1;
+}
+.hi{
+    width: 100;
+height: 140;
+top: 173px;
+left: 166px;
+angle: 0 deg;
+opacity: 1;    
+}
+.hu{
+    width: 100;
+height: 140;
+top: 173px;
+left: 166px;
+angle: 0 deg;
+opacity: 1;  
+}
+.hw{
+   width: 100;
+height: 140;
+top: 173px;
+left: 166px;
+angle: 0 deg;
+opacity: 1; 
+}
+.hx{
+   width: 100;
+height: 140;
+top: 173px;
+left: 166px;
+angle: 0 deg;
+opacity: 1;
+}
+.hc{
+   width: 100;
+height: 140;
+top: 173px;
+left: 166px;
+angle: 0 deg;
+opacity: 1; 
+}
